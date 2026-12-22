@@ -15,8 +15,7 @@ and looks up the missing ones with the osu! API.
 ## Build (Windows)
 
 1. Install [Python](https://www.python.org/downloads/) with the `py` launcher.
-2. Optional: put an `icon.ico` next to `build.bat`.
-3. Run `build.bat`. The app is created at `dist\osr2map.exe`.
+2. Run `build.bat`. The app is created at `dist\osr2map.exe`.
 
 To run without building: `py osr2map.py`
 
