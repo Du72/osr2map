@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.osr
+*.osdb
+missing_beatmaps.txt
+osr2map.json
+osu_missing_maps.json
+.env
